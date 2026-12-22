@@ -34,15 +34,18 @@ sources/        Image and audio assets (sprites, sound effects)
 
 No build tools or package manager are required. To run the game locally, serve the project folder with any static file server (opening `index.html` directly via `file://` may block asset loading in some browsers due to CORS restrictions).
 
-Using Node.js (if installed):
-
 ```bash
 git clone https://github.com/erol-celik/PortGame.git
 cd PortGame
+```
+
+With Node.js:
+
+```bash
 npx serve .
 ```
 
-Or using Python:
+Or with Python:
 
 ```bash
 python -m http.server 8000

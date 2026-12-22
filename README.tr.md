@@ -24,7 +24,7 @@ Saf HTML5 Canvas ve JavaScript ile geliştirilmiş, tarayıcı tabanlı 2D liman
 ## Proje Yapısı
 
 ```
-index.html      Sayfa iskeleti ve arayüz katmanı işaretlemesi
+index.html      Sayfa yapısı ve arayüz katmanı
 style.css       Arayüz katmanı ve canvas düzeni stilleri
 game.js         Oyun mantığı, render işlemleri ve simülasyon döngüsü
 sources/        Görsel ve ses varlıkları (sprite'lar, ses efektleri)
@@ -32,23 +32,26 @@ sources/        Görsel ve ses varlıkları (sprite'lar, ses efektleri)
 
 ## Başlarken
 
-Herhangi bir derleme aracı veya paket yöneticisi gerekmez. Oyunu yerelde çalıştırmak için proje klasörünü herhangi bir statik dosya sunucusuyla servis edin (`index.html` dosyasını doğrudan `file://` ile açmak, bazı tarayıcılarda CORS kısıtlamaları nedeniyle varlık yüklemesini engelleyebilir).
-
-Node.js kullanarak (kuruluysa):
+Herhangi bir derleme aracı veya paket yöneticisi gerekmez. Oyunu yerelde çalıştırmak için proje klasörünü bir statik dosya sunucusuyla aç (`index.html` dosyasını doğrudan `file://` ile açmak, bazı tarayıcılarda CORS kısıtlamaları nedeniyle varlık yüklemesini engelleyebilir).
 
 ```bash
 git clone https://github.com/erol-celik/PortGame.git
 cd PortGame
+```
+
+Node.js ile:
+
+```bash
 npx serve .
 ```
 
-Veya Python kullanarak:
+Ya da Python ile:
 
 ```bash
 python -m http.server 8000
 ```
 
-Ardından tarayıcınızda yazdırılan yerel URL'yi açın (ör. `http://localhost:8000`).
+Ardından terminalde yazan adresi tarayıcıda aç (ör. `http://localhost:8000`).
 
 ## Kullanım / Kontroller
 
@@ -57,7 +60,7 @@ Ardından tarayıcınızda yazdırılan yerel URL'yi açın (ör. `http://localh
 - `E`: korna (işçilerin yanında zorunlu)
 - Vardiya bitince `Boşluk` tuşuna iki kez bas: yeniden başlat
 
-Verimlilik puanınızı en üst düzeye çıkarmak için vardiya süresi dolmadan önce operasyon emrini (atanan konteyneri alıp teslim etme) temiz bir güvenlik kaydıyla tamamlayın.
+Yüksek puan için vardiya bitmeden ve kural ihlali yapmadan atanan konteyneri teslim et.
 
 ## Lisans
 

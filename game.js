@@ -79,23 +79,6 @@ let reeferDeadlineMs = null;
 let globalTimeLeft = 120;
 let shiftTimeHours = 16.0;
 
-const background = new Image();
-background.src = "background.png";
-background.onload = () => {
-  // World is locked to 1920x1080 — do not override from image.
-  zones = buildZones();
-  buildings = buildBuildings();
-  setupShip();
-  spawnParkedTrucks();
-  updateCamera();
-};
-background.onerror = () => {
-  // Fallback path if image is stored in sources/.
-  if (!background.src.includes("sources/background.png")) {
-    background.src = "sources/background.png";
-  }
-};
-
 function clamp(value, min, max) {
   return Math.max(min, Math.min(max, value));
 }

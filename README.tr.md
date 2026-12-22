@@ -1,6 +1,10 @@
 # Port Simulation
 
+[English](README.md) · **Türkçe**
+
 Saf HTML5 Canvas ve JavaScript ile geliştirilmiş, tarayıcı tabanlı 2D liman/konteyner sahası sürüş simülasyonu. Oyuncu, simüle edilmiş bir konteyner terminalinde bir araç kullanarak konteynerleri alır ve teslim eder; bunu yaparken vardiya süresi ve verimlilik puanlama sistemi altında güvenlik kurallarına (hız limiti, işçilerin yanında korna kullanımı) uymak zorundadır.
+
+![Konteyner terminalinde ilerleyen araç, görev ve puan panelleri](docs/driving.png)
 
 ## Özellikler
 
@@ -33,6 +37,8 @@ Herhangi bir derleme aracı veya paket yöneticisi gerekmez. Oyunu yerelde çal�
 Node.js kullanarak (kuruluysa):
 
 ```bash
+git clone https://github.com/erol-celik/PortGame.git
+cd PortGame
 npx serve .
 ```
 
@@ -46,17 +52,13 @@ Ardından tarayıcınızda yazdırılan yerel URL'yi açın (ör. `http://localh
 
 ## Kullanım / Kontroller
 
-- `W` / `A` / `S` / `D` — aracı sürme
-- Etkileşim tuşu (oyun içi panelde belirtilir) — konteyner alma / bırakma
-- Korna tuşu — korna çalma (işçilerin yanında güvenlik uyumu için gereklidir)
-- Boşluk tuşuna çift dokunuş — vardiyayı yeniden başlatma
+- `W` / `A` / `S` / `D`: sürüş
+- `Boşluk`: konteyner al ya da bırak
+- `E`: korna (işçilerin yanında zorunlu)
+- Vardiya bitince `Boşluk` tuşuna iki kez bas: yeniden başlat
 
 Verimlilik puanınızı en üst düzeye çıkarmak için vardiya süresi dolmadan önce operasyon emrini (atanan konteyneri alıp teslim etme) temiz bir güvenlik kaydıyla tamamlayın.
 
-## Bilinen Sorunlar
-
-- `game.js` dosyası, depoda şu anda bulunmayan bir `background.png` arka plan görseline referans veriyor (yedek olarak `sources/background.png` de deneniyor). Arka plan görselinin düzgün yüklenmesi için eksik dosyanın eklenmesi veya referansın güncellenmesi gerekiyor.
-
 ## Lisans
 
-Bu depoda şu anda bir lisans dosyası bulunmamaktadır. Bir lisans eklenmediği sürece tüm haklar yazara aittir. Bu projeyi paylaşmayı veya açık kaynak yapmayı düşünüyorsanız, başkalarının kodu hangi şartlarda kullanabileceğini, değiştirebileceğini ve dağıtabileceğini belirten bir `LICENSE` dosyası (ör. MIT, Apache-2.0) ekleyin.
+Tüm hakları saklıdır.

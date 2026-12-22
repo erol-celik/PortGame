@@ -1,6 +1,10 @@
 # Port Simulation
 
+**English** · [Türkçe](README.tr.md)
+
 A browser-based 2D port/container-yard driving simulation built with vanilla HTML5 Canvas and JavaScript. The player operates a vehicle inside a simulated container terminal, picking up and delivering containers while following safety rules (speed limits, horn usage near workers) under a shift timer and efficiency scoring system.
+
+![A truck driving through the container terminal, with the task and score panels](docs/driving.png)
 
 ## Features
 
@@ -33,6 +37,8 @@ No build tools or package manager are required. To run the game locally, serve t
 Using Node.js (if installed):
 
 ```bash
+git clone https://github.com/erol-celik/PortGame.git
+cd PortGame
 npx serve .
 ```
 
@@ -46,17 +52,13 @@ Then open the printed local URL (e.g. `http://localhost:8000`) in your browser.
 
 ## Usage / Controls
 
-- `W` / `A` / `S` / `D` — drive the vehicle
-- Interact key (see in-game panel) — pick up / drop off a container
-- Horn key — sound the horn (required near workers for safety compliance)
-- Double-tap space — restart the shift
+- `W` / `A` / `S` / `D`: drive
+- `Space`: pick up or drop off a container
+- `E`: horn (required near workers)
+- Double-tap `Space` after the shift ends: restart
 
 Complete the operation order (pick up and deliver the assigned container) before the shift clock runs out while maintaining a clean safety record to maximize your efficiency score.
 
-## Known Issues
-
-- `game.js` references a `background.png` background image (with a fallback to `sources/background.png`) that is not currently present in the repository. Add the missing asset or update the reference before relying on the background image.
-
 ## License
 
-No license file is currently included in this repository. All rights are reserved by the author unless a license is added. If you intend to share or open-source this project, add a `LICENSE` file (e.g. MIT, Apache-2.0) specifying the terms under which others may use, modify, and distribute the code.
+All rights reserved.
